@@ -33,12 +33,16 @@ services:
     build:
       context: ./portal
       args:
+        # Browser-reachable URLs (baked into the client bundle at build time)
         NEXT_PUBLIC_PYTHON_API_URL: http://localhost:8001
         NEXT_PUBLIC_JAVA_API_URL: http://localhost:8080
         NEXT_PUBLIC_ML_API_URL: http://localhost:8000
     ports:
       - "3000:3000"
     environment:
+      # SSR inside this container must use Docker DNS service names
+      PYTHON_API_URL: http://python-backend:8001
+      JAVA_API_URL: http://java-backend:8080
       NEXT_PUBLIC_PYTHON_API_URL: http://localhost:8001
       NEXT_PUBLIC_JAVA_API_URL: http://localhost:8080
       NEXT_PUBLIC_ML_API_URL: http://localhost:8000
