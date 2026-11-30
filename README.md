@@ -9,7 +9,7 @@ Complete solution for:
 
 ```
 ┌─────────────────┐
-│  Next.js Portal │  :3000
+│  Next.js Portal │  :3100
 │  /estimator     │
 │  /market        │
 └────────┬────────┘
@@ -30,7 +30,7 @@ Python BFF   Java API
 | `ml-api` | Python 3.12, FastAPI, scikit-learn | 8000 | Regression model (`/predict`, `/model-info`, `/health`) |
 | `python-backend` | Python 3.12, FastAPI | 8001 | Property Value Estimator BFF |
 | `java-backend` | Java 21, Spring Boot 3.4.4 | 8080 | Market analysis, caching, CSV/PDF export |
-| `portal` | Next.js 15 App Router + Tailwind | 3000 | Unified UI |
+| `portal` | Next.js 15 App Router + Tailwind | 3100 | Unified UI |
 
 ## Quick start (Docker)
 
@@ -40,7 +40,7 @@ docker compose up --build
 
 Then open:
 
-- Portal: http://localhost:3000
+- Portal: http://localhost:3100
 - ML Swagger: http://localhost:8000/docs
 - Python API docs: http://localhost:8001/docs
 - Java API: http://localhost:8080/api/stats

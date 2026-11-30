@@ -38,8 +38,9 @@ services:
         NEXT_PUBLIC_JAVA_API_URL: http://localhost:8080
         NEXT_PUBLIC_ML_API_URL: http://localhost:8000
     ports:
-      - "3000:3000"
+      - "3100:3100"
     environment:
+      PORT: "3100"
       # SSR inside this container must use Docker DNS service names
       PYTHON_API_URL: http://python-backend:8001
       JAVA_API_URL: http://java-backend:8080

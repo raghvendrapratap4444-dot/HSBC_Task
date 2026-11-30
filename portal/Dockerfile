@@ -24,5 +24,6 @@ ENV NODE_ENV=production
 COPY --from=builder /app/public ./public
 COPY --from=builder /app/.next/standalone ./
 COPY --from=builder /app/.next/static ./.next/static
-EXPOSE 3000
+ENV PORT=3100
+EXPOSE 3100
 CMD ["node", "server.js"]

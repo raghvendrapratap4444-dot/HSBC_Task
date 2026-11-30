@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Explicit content roots — auto-detect was emitting an empty utilities layer */
+@source "../**/*.{js,ts,jsx,tsx}";
+
 :root {
   --background: #f3f6f4;
   --surface: #ffffff;
