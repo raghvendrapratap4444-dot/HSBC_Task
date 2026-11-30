@@ -1,5 +1,9 @@
 server:
   port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+    include-exception: true
 
 spring:
   application:
@@ -11,7 +15,7 @@ spring:
 
 ml:
   api:
-    url: ${ML_API_URL:http://localhost:8000}
+    url: ${ML_API_URL:http://127.0.0.1:8000}
 
 housing:
   data:

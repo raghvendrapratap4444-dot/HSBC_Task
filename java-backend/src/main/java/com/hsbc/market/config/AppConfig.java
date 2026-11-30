@@ -1,11 +1,9 @@
 package com.hsbc.market.config;
 
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.cache.CacheManager;
 import org.springframework.cache.caffeine.CaffeineCacheManager;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.web.client.RestClient;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
@@ -15,11 +13,6 @@ import java.util.concurrent.TimeUnit;
 
 @Configuration
 public class AppConfig {
-
-    @Bean
-    public RestClient mlRestClient(@Value("${ml.api.url}") String mlApiUrl) {
-        return RestClient.builder().baseUrl(mlApiUrl).build();
-    }
 
     @Bean
     public CacheManager cacheManager() {
